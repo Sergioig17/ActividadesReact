@@ -1,0 +1,7 @@
+div#animal{
+    position:relative;
+    background-color: grey;
+    color:white;
+    width: 30%;
+    margin: 0px;
+}

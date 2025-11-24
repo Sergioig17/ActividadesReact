@@ -1,0 +1,8 @@
+div #Ejercicio1{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    align-content: center;
+    display: grid;
+    justify-content: center;
+}

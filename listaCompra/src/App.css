@@ -1,0 +1,7 @@
+body {
+    background: #2c2c2c;
+    font-family: "Segoe UI", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
